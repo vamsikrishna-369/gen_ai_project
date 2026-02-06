@@ -1,0 +1,7 @@
+spacy
+nltk
+streamlit
+python-docx
+PyPDF2
+langdetect
+openai
